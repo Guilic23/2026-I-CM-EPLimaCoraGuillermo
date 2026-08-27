@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/tvCodTrabajador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese Codigo del Trabajador"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+
+
+         />
+
+    <EditText
+        android:id="@+id/edCodTrabajador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Ej:000222"
+        app:layout_constraintTop_toBottomOf="@+id/tvCodTrabajador"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+    <TextView
+        android:id="@+id/tvnombretrabajador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese Nombre del trabajador :"
+        app:layout_constraintTop_toBottomOf="@+id/edCodTrabajador"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+    <EditText
+        android:id="@+id/edNombreTrabajador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Ej:Juan"
+        app:layout_constraintTop_toBottomOf="@+id/tvnombretrabajador"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp" />
+
+    <CheckBox
+        android:id="@+id/cbSegundoNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="tengo segundo nombre"
+        app:layout_constraintTop_toBottomOf="@+id/edNombreTrabajador"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+    <EditText
+        android:id="@+id/edSegundoNomnre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Ej:Pedro"
+        app:layout_constraintTop_toBottomOf="@+id/cbSegundoNombre"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        />
+
+    <TextView
+        android:id="@+id/tvApellido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese su Apellido :"
+        app:layout_constraintTop_toBottomOf="@+id/edSegundoNomnre"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp" />
+
+    <EditText
+        android:id="@+id/edApellido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Ej:Lima"
+        app:layout_constraintTop_toBottomOf="@+id/tvApellido"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"/>
+
+    <TextView
+        android:id="@+id/tvEdad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese su edad :"
+        app:layout_constraintTop_toBottomOf="@+id/edApellido"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+    <EditText
+        android:id="@+id/edEdad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Ej:25"
+        app:layout_constraintTop_toBottomOf="@+id/tvEdad"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp" />
+
+
+
+    <TextView
+        android:id="@+id/tVArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese el Area donde pertenece :"
+        app:layout_constraintTop_toBottomOf="@+id/edEdad"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+    <Spinner
+        android:id="@+id/spArea"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/tVArea"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+         />
+
+
+
+    <Button
+        android:id="@+id/btnTerminar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Terminar"
+        app:layout_constraintTop_toBottomOf="@+id/spArea"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        />
+
+
+    <TextView
+        android:id="@+id/tvCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ingrese el campo que ocupe para el area de :"
+        app:layout_constraintTop_toBottomOf="@+id/btnTerminar"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+
+         />
+
+
+    <EditText
+        android:id="@+id/edCargoArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:hint="Ej:Arquitecto"
+        app:layout_constraintTop_toBottomOf="@+id/tvCargo"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
